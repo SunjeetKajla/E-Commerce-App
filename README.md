@@ -2,7 +2,7 @@
 
 A comprehensive e-commerce mobile application built with React Native and Expo, featuring product listings, shopping cart, favorites, and user profile management.
 
-# Video Link - []()
+# Video Link - [Tap here to view](https://drive.google.com/file/d/1JYQJ3CDN_w3bwr_rOR6o3xE7UZwf8Gjn/view?usp=sharing)
 
 ## Features
 
